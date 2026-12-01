@@ -95,7 +95,7 @@ jobs:
     permissions:
       issues: write
     steps:
-      - uses: actions/github-script@v8
+      - uses: actions/github-script@v9
         env:
           RESULT: ${{ needs.deploy.result }}
           SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
